@@ -1,0 +1,110 @@
+{
+  "funnel": {
+    "enrollment": {
+      "impressions": 125000,
+      "clicks": 4875,
+      "leads": 487,
+      "qualifiedLeads": 156,
+      "crmSynced": 148,
+      "enrolled": 67
+    },
+    "ce": {
+      "impressions": 45000,
+      "clicks": 1890,
+      "leads": 189,
+      "qualifiedLeads": 67,
+      "crmSynced": 64,
+      "enrolled": 28
+    },
+    "alumni": {
+      "impressions": 78000,
+      "clicks": 3510,
+      "leads": 267,
+      "qualifiedLeads": 112,
+      "crmSynced": 106,
+      "enrolled": 89
+    }
+  },
+  "metrics": {
+    "enrollment": {
+      "qualifiedLeads": 156,
+      "qualifiedLeadsChange": 12.5,
+      "costPerQualifiedLead": 288,
+      "costPerQualifiedLeadChange": -5.2,
+      "costPerEnrollment": 1342,
+      "conversionRate": 32.0,
+      "conversionRateChange": 3.1,
+      "activeCampaigns": 4
+    },
+    "ce": {
+      "qualifiedLeads": 67,
+      "qualifiedLeadsChange": 8.3,
+      "costPerQualifiedLead": 342,
+      "costPerQualifiedLeadChange": -2.8,
+      "costPerEnrollment": 875,
+      "conversionRate": 35.5,
+      "conversionRateChange": 1.8,
+      "activeCampaigns": 3
+    },
+    "alumni": {
+      "qualifiedLeads": 112,
+      "qualifiedLeadsChange": 15.2,
+      "costPerQualifiedLead": 178,
+      "costPerQualifiedLeadChange": -8.5,
+      "costPerEnrollment": null,
+      "conversionRate": 42.0,
+      "conversionRateChange": 5.6,
+      "activeCampaigns": 3
+    }
+  },
+  "trending": {
+    "enrollment": [
+      { "date": "2025-10-08", "qualifiedLeads": 28 },
+      { "date": "2025-10-15", "qualifiedLeads": 32 },
+      { "date": "2025-10-22", "qualifiedLeads": 35 },
+      { "date": "2025-10-29", "qualifiedLeads": 31 },
+      { "date": "2025-11-05", "qualifiedLeads": 38 },
+      { "date": "2025-11-12", "qualifiedLeads": 42 },
+      { "date": "2025-11-19", "qualifiedLeads": 39 },
+      { "date": "2025-11-26", "qualifiedLeads": 45 },
+      { "date": "2025-12-03", "qualifiedLeads": 48 },
+      { "date": "2025-12-10", "qualifiedLeads": 52 },
+      { "date": "2025-12-17", "qualifiedLeads": 47 },
+      { "date": "2025-12-24", "qualifiedLeads": 35 },
+      { "date": "2025-12-31", "qualifiedLeads": 41 },
+      { "date": "2026-01-06", "qualifiedLeads": 56 }
+    ],
+    "ce": [
+      { "date": "2025-10-08", "qualifiedLeads": 12 },
+      { "date": "2025-10-15", "qualifiedLeads": 15 },
+      { "date": "2025-10-22", "qualifiedLeads": 14 },
+      { "date": "2025-10-29", "qualifiedLeads": 18 },
+      { "date": "2025-11-05", "qualifiedLeads": 16 },
+      { "date": "2025-11-12", "qualifiedLeads": 19 },
+      { "date": "2025-11-19", "qualifiedLeads": 21 },
+      { "date": "2025-11-26", "qualifiedLeads": 17 },
+      { "date": "2025-12-03", "qualifiedLeads": 23 },
+      { "date": "2025-12-10", "qualifiedLeads": 20 },
+      { "date": "2025-12-17", "qualifiedLeads": 22 },
+      { "date": "2025-12-24", "qualifiedLeads": 14 },
+      { "date": "2025-12-31", "qualifiedLeads": 18 },
+      { "date": "2026-01-06", "qualifiedLeads": 25 }
+    ],
+    "alumni": [
+      { "date": "2025-10-08", "qualifiedLeads": 18 },
+      { "date": "2025-10-15", "qualifiedLeads": 22 },
+      { "date": "2025-10-22", "qualifiedLeads": 25 },
+      { "date": "2025-10-29", "qualifiedLeads": 28 },
+      { "date": "2025-11-05", "qualifiedLeads": 24 },
+      { "date": "2025-11-12", "qualifiedLeads": 31 },
+      { "date": "2025-11-19", "qualifiedLeads": 29 },
+      { "date": "2025-11-26", "qualifiedLeads": 33 },
+      { "date": "2025-12-03", "qualifiedLeads": 36 },
+      { "date": "2025-12-10", "qualifiedLeads": 38 },
+      { "date": "2025-12-17", "qualifiedLeads": 35 },
+      { "date": "2025-12-24", "qualifiedLeads": 28 },
+      { "date": "2025-12-31", "qualifiedLeads": 32 },
+      { "date": "2026-01-06", "qualifiedLeads": 42 }
+    ]
+  }
+}

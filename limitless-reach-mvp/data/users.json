@@ -1,0 +1,23 @@
+[
+  {
+    "id": "usr_001",
+    "email": "greg@lakeb2b.com",
+    "password": "admin123",
+    "name": "Greg",
+    "role": "admin"
+  },
+  {
+    "id": "usr_002",
+    "email": "sdr@lakeb2b.com",
+    "password": "sdr123",
+    "name": "SDR User",
+    "role": "sdr"
+  },
+  {
+    "id": "usr_003",
+    "email": "jennifer.sisane@vcu.edu",
+    "password": "jennifer123",
+    "name": "Jennifer Sisane",
+    "role": "dashboard_viewer"
+  }
+]
